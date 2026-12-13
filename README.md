@@ -4,10 +4,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0963-minimum-area-rectangle-ii](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/0963-minimum-area-rectangle-ii) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Hash Table
 |  |
 | ------- |
+| [0963-minimum-area-rectangle-ii](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/0963-minimum-area-rectangle-ii) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |
@@ -17,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Math
+|  |
+| ------- |
+| [0963-minimum-area-rectangle-ii](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/0963-minimum-area-rectangle-ii) |
+## Geometry
+|  |
+| ------- |
+| [0963-minimum-area-rectangle-ii](https://github.com/PrakharIII/LEETCODE-QUESTIONS/tree/master/0963-minimum-area-rectangle-ii) |
 <!---LeetCode Topics End-->
